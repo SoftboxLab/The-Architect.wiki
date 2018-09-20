@@ -1,12 +1,18 @@
-Online
-npx @softboxlab/The-Architect [command] [options]
+### Online
 
-Local
-npm i -g @softboxlab/The-Architect
+`npx @softboxlab/The-Architect [command] [options]`
 
-or
+### Local
 
-yarn global add @softboxlab/The-Architect
+`npm i -g @softboxlab/The-Architect`
+
+### or
+
+`yarn global add @softboxlab/The-Architect`
+
+
+
+
 
 
 
