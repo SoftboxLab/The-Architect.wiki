@@ -1,1 +1,0 @@
-Who does not find it super annoying to have to configure IDE's? DotCode is intended to facilitate at least 90% of these predefined settings to assist in user development.
