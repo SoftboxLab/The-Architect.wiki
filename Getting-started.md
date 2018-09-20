@@ -1,1 +1,1 @@
-npm is the package manager for the Node JavaScript platform
+How do I start with The-Architect after I installed it?
