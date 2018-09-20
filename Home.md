@@ -1,1 +1,1 @@
-Welcome to the The-Architect wiki!
+Executing VSCode Settings (for Linux, already for Mac and Windows)
